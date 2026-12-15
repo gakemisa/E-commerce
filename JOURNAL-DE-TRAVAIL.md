@@ -53,7 +53,7 @@ Une entrée par séance de travail et par personne. Écrire l'entrée au moment 
 |---|---|---|---|---|---|---|---|---|
 |15/12/2026 | 14:50 | 15:01 | GARIELLE Sam | 0| Installation de flight et des dossiers, fichiers | Creation de tous les dossiers | edfa0d7 | OK |
 | 15/12/2026 | 15:10 | GARIELLE Sam |0 | Séparer header, footer et contenu | ajout de contenu dans header.php, footer.php | app/views/partials/header.php  | 9b6239c | partiel|
-|15/12/2026 | 15:30| 16:00| RAKOTONIRINA Valisoa| 1| Creation de la base de donnee| /app/model/categorie.php| | Ok|
+|15/12/2026 | 15:30| 16:00| RAKOTONIRINA Valisoa| 1| Creation de la base de donnee| /app/model/categorie.php| d1c87bf| Ok|
 | 15/12/2026 | 16:10 | 16:57| GARIELLE Sam | 0 | Chemin | /app/nodels/PageModel |  | partiel |
 | | | | | | | | | |
 | | | | | | | | | |
@@ -146,14 +146,14 @@ git shortlog -sne --all
 
 | Membre | Nombre de commits | Part estimée du travail (%) | Parties réalisées |
 |---|---|---|---|
-| | | | |
-| | | | |
+|Garielle Sam | 8| 40| 0|
+|Rakotonirina Valisoa | 4| 60| 1|
 
 ### Questions de compréhension (réponses individuelles, 3 lignes maximum)
 
 | Question | Réponse de l'étudiant 1 | Réponse de l'étudiant 2 |
 |---|---|---|
-| Pourquoi les chemins `assets/...` du template ont-ils été remplacés par `/assets/...` ? | le chemin /assets/ a ete remplace puisque tout fichier utiliser dans la page visible ,interface se place dans public|  |
+| Pourquoi les chemins `assets/...` du template ont-ils été remplacés par `/assets/...` ? | le chemin /assets/ a ete remplace puisque tout fichier utiliser dans la page visible ,interface se place dans public| Parce que avant la racine du projet etait alignee a asset et maintenant ce n'est plus le cas |
 | Pourquoi utilise-t-on une requête préparée au lieu de concaténer l'identifiant dans le SQL ? |  | |
 | Pourquoi la suppression d'un produit passe-t-elle par POST et non par un lien simple ? | | |
 | Quelle partie du code a été la plus difficile à écrire, et pourquoi ? | | |
@@ -165,13 +165,13 @@ git shortlog -sne --all
 | Étape | Terminé (oui, partiel, non) | Reste à faire ou limites connues |
 |---|---|---|
 | 0 | partiel| fonction page() |
-| 1 | oui| aucune|
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
+| 1 | partiel| |
+| 2 | non| |
+| 3 | non| |
+| 4 | non| |
+| 5 | non| |
+| 6 | non| |
+| 7 | non| |
 ---
 
 

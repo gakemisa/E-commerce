@@ -67,28 +67,28 @@ Un bloc par prompt. Copier le modèle.
 
 ### Prompt n° 1
 
-- **Date et heure :**
-- **Auteur :** Prénom NOM
-- **Outil et modèle :** (exemple : Claude Sonnet, ChatGPT, GitHub Copilot)
-- **Étape concernée :**
-- **Objectif visé :**
+- **Date et heure :16:25
+- **Auteur :** GARIELLE Sam
+- **Outil et modèle :** Claude Haiku moyen
+- **Étape concernée :** 2-3-Separer header
+- **Objectif visé :** Comprendre la syntaxe pour le layout
 
 **Prompt envoyé :**
 
 ```text
-(coller ici le prompt complet)
+Pourquoi render recoit 3 arguments au lieu de 2 normalement
 ```
 
 **Réponse de l'IA (résumé en 2 à 5 lignes) :**
 
-> ...
+> Au lieu de passer directement a la page apres le render, le rendu html est stockee dans une variable qui est le troisieme argument et pourra etre utiliser si on a un layout pour assembler une page
 
-**Utilisation de la réponse :** `utilisée telle quelle` / `utilisée après modification` / `rejetée`
+**Utilisation de la réponse :** `utilisée telle quelle` 
 
-- **Modifications faites par l'étudiant et raison :**
+- **Modifications faites par l'étudiant et raison :** Pas de modification mais application 
 - **Vérification :** comment la réponse a été testée (exécution, test dans le navigateur, lecture du code)
-- **Fichier(s) et commit concernés :**
-- **Explication personnelle :** expliquer en 2 phrases le fonctionnement du code obtenu, avec les mots de l'étudiant
+- **Fichier(s) et commit concernés :** 
+- **Explication personnelle :** La fonction page permet d'afficher correctement le menu total et on peut modifier le header et le footer en un seul fichier pour changer tous les autres utilisant le meme template
 
 ### Prompt n° 2
 
@@ -164,15 +164,15 @@ git shortlog -sne --all
 | Étape | Terminé (oui, partiel, non) | Reste à faire ou limites connues |
 |---|---|---|
 | 0 | partiel| fonction page() |
-| 1 | | |
+| 1 | oui| aucune|
 | 2 | | |
 | 3 | | |
 | 4 | | |
 | 5 | | |
 | 6 | | |
 | 7 | | |
-
 ---
+
 
 ## 8. Liste de contrôle avant rendu
 

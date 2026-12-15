@@ -1,9 +1,10 @@
 <?php
+namespace App\Models;
 
 class PageModel{
 
     public function page(): void{
-        $cats = 0;
+        $cats = (new categorie())->liste_categories();
         Flight::render('partials/header', ['categories' => $cats], 'header');
         Flight::render('partials/footer', [], 'footer');
         Flight::render('home', [], 'contenu');

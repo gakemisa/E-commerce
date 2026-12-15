@@ -14,7 +14,7 @@
 | Date du TD |15 Decembre 2026 15:10 |
 | Dépôt Git (URL) | https://github.com/gakemisa/E-commerce.git |
 | Branche rendue | `main` |
-| Dernier commit rendu (hash) | 15 decembre 2026 15:01 |
+| Dernier commit rendu (hash) | 15 decembre 2026 16:03 |
 | Lien vers le dépôt public ou accès donné à l'enseignant |  |
 
 ### Membres du groupe
@@ -53,7 +53,7 @@ Une entrée par séance de travail et par personne. Écrire l'entrée au moment 
 |---|---|---|---|---|---|---|---|---|
 | *Exemple* 15/12/2026 | 08:30 | 09:10 | Prénom NOM | 1 | Création de `categorie`, fonction `liste_categories()`, menu en boucle | `sql/schema.sql`, `app/models/categorie.php`, `app/views/partials/header.php` | `a1b2c3d` | OK |
 |15/12/2026 | 14:50 | 15:01 | GARIELLE Sam | 0| Installation de flight et des dossiers, fichiers | Creation de tous les dossiers | edfa0d7 | OK |
-| | | | | | | | | |
+| 15/12/2026 | 15:10 | GARIELLE Sam |0 | Séparer header, footer et contenu | ajout de contenu dans header.php, footer.php | app/views/partials/header.php  | 9b6239c | partiel|
 | | | | | | | | | |
 
 ---
@@ -162,7 +162,7 @@ git shortlog -sne --all
 
 | Étape | Terminé (oui, partiel, non) | Reste à faire ou limites connues |
 |---|---|---|
-| 0 | oui| Aucun |
+| 0 | partiel| fonction page() |
 | 1 | | |
 | 2 | | |
 | 3 | | |

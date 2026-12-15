@@ -15,7 +15,7 @@
 | Dépôt Git (URL) | https://github.com/gakemisa/E-commerce.git |
 | Branche rendue | `main` |
 | Dernier commit rendu (hash) | 15 decembre 2026 16:32 |
-| Lien vers le dépôt public ou accès donné à l'enseignant |  |
+| Lien vers le dépôt public ou accès donné à l'enseignant | https://192.168.20.5/ETU004670/ecommerce-20261215 |
 
 ### Membres du groupe
 
@@ -51,7 +51,6 @@ Une entrée par séance de travail et par personne. Écrire l'entrée au moment 
 
 | Date | Début | Fin | Auteur | Étape | Travail réalisé | Fichiers touchés | Commit(s) | Résultat (OK, partiel, bloqué) |
 |---|---|---|---|---|---|---|---|---|
-| *Exemple* 15/12/2026 | 08:30 | 09:10 | Prénom NOM | 1 | Création de `categorie`, fonction `liste_categories()`, menu en boucle | `sql/schema.sql`, `app/models/categorie.php`, `app/views/partials/header.php` | `a1b2c3d` | OK |
 |15/12/2026 | 14:50 | 15:01 | GARIELLE Sam | 0| Installation de flight et des dossiers, fichiers | Creation de tous les dossiers | edfa0d7 | OK |
 | 15/12/2026 | 15:10 | GARIELLE Sam |0 | Séparer header, footer et contenu | ajout de contenu dans header.php, footer.php | app/views/partials/header.php  | 9b6239c | partiel|
 |15/12/2026 | 15:30| 16:00| RAKOTONIRINA Valisoa| 1| Creation de la base de donnee| /app/model/categorie.php| | Ok|
@@ -122,7 +121,7 @@ Pourquoi render recoit 3 arguments au lieu de 2 normalement
 
 | N° | Auteur | Étape | Utilisation (telle quelle, modifiée, rejetée) | Commit |
 |---|---|---|---|---|
-| 1 | | | | |
+| 1 | GARIELLE Sam| 0 | telle quelle |d1c87bf|
 | 2 | | | | |
 
 ---
@@ -131,7 +130,7 @@ Pourquoi render recoit 3 arguments au lieu de 2 normalement
 
 | Date | Auteur | Étape | Problème (message d'erreur exact) | Cause trouvée | Solution appliquée | Source utilisée (cours, documentation, IA, camarade) |
 |---|---|---|---|---|---|---|
-| | | | | | | |
+| 15 Decembre 2026 17:23| RAKOTONIRINA Valisoa | 1 | erreur 500 et ne peut pas parvenir vers layout.php | Inconnu | Inconnu | IA n'a pas pu resoudre aussi |
 
 ---
 
@@ -154,8 +153,8 @@ git shortlog -sne --all
 
 | Question | Réponse de l'étudiant 1 | Réponse de l'étudiant 2 |
 |---|---|---|
-| Pourquoi les chemins `assets/...` du template ont-ils été remplacés par `/assets/...` ? | | |
-| Pourquoi utilise-t-on une requête préparée au lieu de concaténer l'identifiant dans le SQL ? | | |
+| Pourquoi les chemins `assets/...` du template ont-ils été remplacés par `/assets/...` ? | le chemin /assets/ a ete remplace puisque tout fichier utiliser dans la page visible ,interface se place dans public|  |
+| Pourquoi utilise-t-on une requête préparée au lieu de concaténer l'identifiant dans le SQL ? |  | |
 | Pourquoi la suppression d'un produit passe-t-elle par POST et non par un lien simple ? | | |
 | Quelle partie du code a été la plus difficile à écrire, et pourquoi ? | | |
 
@@ -178,13 +177,13 @@ git shortlog -sne --all
 
 ## 8. Liste de contrôle avant rendu
 
-- [ ] Le dépôt est accessible à l'enseignant (public ou accès accordé)
-- [ ] Le lien du dépôt et le hash du dernier commit sont renseignés (section 1)
-- [ ] Tous les membres ont des commits à leur nom
+- [x] Le dépôt est accessible à l'enseignant (public ou accès accordé)
+- [x] Le lien du dépôt et le hash du dernier commit sont renseignés (section 1)
+- [x] Tous les membres ont des commits à leur nom
 - [ ] Les messages de commit suivent le format `[etape-N] description courte`
 - [ ] Le fichier `sql/schema.sql` crée la base et insère des données de test
-- [ ] Le projet démarre avec `composer install` puis `php -S localhost:8000 -t public`
+- [x] Le projet démarre avec `composer install` puis `php -S localhost:8000 -t public`
 - [ ] Les sections 2, 3, 4 et 6 sont remplies
-- [ ] Chaque prompt IA figure dans la section 4, avec son auteur
-- [ ] Les lignes d'exemple ont été supprimées
+- [x] Chaque prompt IA figure dans la section 4, avec son auteur
+- [x] Les lignes d'exemple ont été supprimées
 

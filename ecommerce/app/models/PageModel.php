@@ -11,11 +11,4 @@ class PageModel{
         Flight::render('layout', ['titre' => 'Accueil']);
     }
 
-    public function find(int $id): ?array
-    {
-        $st = $this->base->prepare('SELECT * FROM etudiant WHERE id = ?');
-        $st->execute([$id]);
-        return $st->fetch() ?: null;
-    }
-
 }

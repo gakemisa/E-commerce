@@ -52,7 +52,7 @@ Une entrée par séance de travail et par personne. Écrire l'entrée au moment 
 | Date | Début | Fin | Auteur | Étape | Travail réalisé | Fichiers touchés | Commit(s) | Résultat (OK, partiel, bloqué) |
 |---|---|---|---|---|---|---|---|---|
 | *Exemple* 15/12/2026 | 08:30 | 09:10 | Prénom NOM | 1 | Création de `categorie`, fonction `liste_categories()`, menu en boucle | `sql/schema.sql`, `app/models/categorie.php`, `app/views/partials/header.php` | `a1b2c3d` | OK |
-| | | | | | | | | |
+|15/12/2026 | 14:50 | 15:01 | GARIELLE Sam | 0| Installation de flight et des dossiers, fichiers | Creation de tous les dossiers | edfa0d7 | OK |
 | | | | | | | | | |
 | | | | | | | | | |
 
@@ -162,7 +162,7 @@ git shortlog -sne --all
 
 | Étape | Terminé (oui, partiel, non) | Reste à faire ou limites connues |
 |---|---|---|
-| 0 | | |
+| 0 | oui| Aucun |
 | 1 | | |
 | 2 | | |
 | 3 | | |

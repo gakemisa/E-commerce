@@ -1,0 +1,9 @@
+<!DOCTYPE html><html lang="fr"><head><link rel="stylesheet" href="style.css"></head>
+<body>
+    <?= $header ?>
+    <?= $contenu ?>
+    <?= $footer ?>
+<script>
+    
+</script>
+</body></html>

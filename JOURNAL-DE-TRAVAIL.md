@@ -55,6 +55,8 @@ Une entrée par séance de travail et par personne. Écrire l'entrée au moment 
 |15/12/2026 | 14:50 | 15:01 | GARIELLE Sam | 0| Installation de flight et des dossiers, fichiers | Creation de tous les dossiers | edfa0d7 | OK |
 | 15/12/2026 | 15:10 | GARIELLE Sam |0 | Séparer header, footer et contenu | ajout de contenu dans header.php, footer.php | app/views/partials/header.php  | 9b6239c | partiel|
 |15/12/2026 | 15:30| 16:00| RAKOTONIRINA Valisoa| 1| Creation de la base de donnee| /app/model/categorie.php| | Ok|
+| 15/12/2026 | 16:10 | 16:57| GARIELLE Sam | 0 | Chemin | /app/nodels/PageModel |  | partiel |
+| | | | | | | | | |
 | | | | | | | | | |
 
 ---

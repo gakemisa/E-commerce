@@ -35,7 +35,7 @@ Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `
 | Étape | Tâche | Responsable principal | Aide apportée par | Statut | Commits (hash courts) |
 |---|---|---|---|---|---|
 | 0 | Installation FlightPHP, layout, header, footer, chemins `/assets` | Sam | Valisoa | Fait | b55229e |
-| 1 | Table `categorie`, menu issu de la base | | | | |
+| 1 | Table `categorie`, menu issu de la base | Valisoa| Sam| Fait| |
 | 2 | Table `produit`, liste des produits d'une catégorie | | | | |
 | 3 | Fiche produit | | | | |
 | 4 | Backoffice : ajout et liste | | | | |
@@ -54,6 +54,7 @@ Une entrée par séance de travail et par personne. Écrire l'entrée au moment 
 | *Exemple* 15/12/2026 | 08:30 | 09:10 | Prénom NOM | 1 | Création de `categorie`, fonction `liste_categories()`, menu en boucle | `sql/schema.sql`, `app/models/categorie.php`, `app/views/partials/header.php` | `a1b2c3d` | OK |
 |15/12/2026 | 14:50 | 15:01 | GARIELLE Sam | 0| Installation de flight et des dossiers, fichiers | Creation de tous les dossiers | edfa0d7 | OK |
 | 15/12/2026 | 15:10 | GARIELLE Sam |0 | Séparer header, footer et contenu | ajout de contenu dans header.php, footer.php | app/views/partials/header.php  | 9b6239c | partiel|
+|15/12/2026 | 15:30| 16:00| RAKOTONIRINA Valisoa| 1| Creation de la base de donnee| /app/model/categorie.php| | Ok|
 | | | | | | | | | |
 
 ---

@@ -14,7 +14,7 @@
 | Date du TD |15 Decembre 2026 15:10 |
 | Dépôt Git (URL) | https://github.com/gakemisa/E-commerce.git |
 | Branche rendue | `main` |
-| Dernier commit rendu (hash) | 15 decembre 2026 16:03 |
+| Dernier commit rendu (hash) | 15 decembre 2026 16:32 |
 | Lien vers le dépôt public ou accès donné à l'enseignant |  |
 
 ### Membres du groupe
